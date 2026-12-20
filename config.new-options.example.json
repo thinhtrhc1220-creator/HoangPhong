@@ -1,0 +1,8 @@
+{
+  "_ghi_chu": "Chỉ là ví dụ. Thêm các khóa bạn cần vào config.json hiện có (không cần thêm cũng chạy bình thường nhờ giá trị mặc định).",
+  "SEND_DELAY_MS": 500,
+  "MAX_RSS_MB": 1200,
+  "AUTO_RESTART_HOURS": 0,
+  "autoInstallMissing": true,
+  "GLOBAL_BAN": false
+}

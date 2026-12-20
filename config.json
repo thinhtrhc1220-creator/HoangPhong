@@ -1,0 +1,111 @@
+{
+    "language": "vi",
+    "DeveloperMode": false,
+    "autoCreateDB": true,
+    "listenEvents": true,
+    "iconUnsend": {
+        "status": true,
+        "icon": "😾"
+    },
+    "notiGroup": false,
+    "NOTIFICATION": true,
+    "allowInbox": true,
+    "SEND_DELAY_MS": 1000,
+    "MAXBOX": 50,
+    "dailyCommandLimit": {
+        "enabled": true,
+        "defaultMax": 50
+    },
+    "commandDisabled": [],
+    "eventDisabled": [],
+    "BOTNAME": "Lunar🌙",
+    "AMDIN_NAME": "Hoàngg Phongg đzs1tg",
+    "FACEBOOK_ADMIN": "https://www.facebook.com/H.Phonggdzs1tg",
+    "PREFIX": "/",
+    "ADMINBOT": [
+        "61566030510980",
+        "61578408813384",
+        "61578849714632",
+        "61578849714632"
+    ],
+    "NDH": [
+        "61566030510980",
+        "100083073319500",
+        "100083073319500",
+        "61595215653228",
+        "61595215653228"
+    ],
+    "DATABASE": {
+        "sqlite": {
+            "storage": "data.sqlite"
+        }
+    },
+    "APPSTATEPATH": "appstate.json",
+    "FCAOption": {
+        "forceLogin": true,
+        "listenEvents": true,
+        "pauseLog": true,
+        "logLevel": "error",
+        "selfListen": true,
+        "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.1 Mobile/15E148 Safari/604.1"
+    },
+    "version": "2.0.0",
+    "cave": {
+        "cooldownTime": 100000
+    },
+    "daily": {
+        "cooldownTime": 540000000,
+        "rewardCoin": 100000,
+        "baseReward": 10000,
+        "streakBonus": 2000,
+        "maxStreakBonus": 20000,
+        "luckyChance": 0.15,
+        "luckyMin": 5000,
+        "luckyMax": 30000,
+        "vipBonus": 1.5
+    },
+    "math": {
+        "WOLFRAM": "T8J8YV-H265UQ762K"
+    },
+    "menu": {
+        "autoUnsend": {
+            "status": true,
+            "timeOut": 30
+        },
+        "sendAttachments": {
+            "status": true,
+            "random": true,
+            "url": "https://i.imgur.com/LKkw8SL.jpg"
+        }
+    },
+    "minecraft": {
+        "APIKEY": ""
+    },
+    "randomname": {
+        "APIKEY": "mi451266190"
+    },
+    "subnau": {
+        "APIKEY": ""
+    },
+    "tikinfo": {
+        "apikey": "fOeckmtu"
+    },
+    "xidach": {
+        "maxPlayers": 5,
+        "normalWinBonus": 1,
+        "superWinBonus": 2,
+        "epicWinBonus": 4
+    },
+    "log": {
+        "enable": true
+    },
+    "spam": {
+        "spamDelay": 2
+    },
+    "subnautica": {
+        "APIKEY": ""
+    },
+    "adminOnly": false,
+    "adminPaseOnly": false,
+    "ndhOnly": false
+}

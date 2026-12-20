@@ -1,0 +1,94 @@
+{
+  "language": "vi",
+  "DeveloperMode": false,
+  "autoCreateDB": true,
+  "listenEvents": true,
+  "iconUnsend": {
+    "status": false,
+    "icon": "❌"
+  },
+  "notiGroup": false,
+  "NOTIFICATION": false,
+  "allowInbox": false,
+  "commandDisabled": [],
+  "eventDisabled": [],
+  "BOTNAME": "Bot",
+  "AMDIN_NAME": "Admin",
+  "FACEBOOK_ADMIN": "",
+  "PREFIX": "/",
+  "ADMINBOT": [],
+  "NDH": [],
+  "DATABASE": {
+    "sqlite": {
+      "storage": "data.sqlite"
+    }
+  },
+  "APPSTATEPATH": "appstate.json",
+  "FCAOption": {
+    "forceLogin": false,
+    "listenEvents": true,
+    "pauseLog": false,
+    "logLevel": "warn",
+    "selfListen": false,
+    "userAgent": ""
+  },
+  "version": "1.2.14",
+  "cave": {
+    "cooldownTime": 5
+  },
+  "daily": {
+    "cooldownTime": 86400,
+    "rewardCoin": 100,
+    "baseReward": 100,
+    "streakBonus": 10,
+    "maxStreakBonus": 100,
+    "luckyChance": 5,
+    "luckyMin": 1,
+    "luckyMax": 100,
+    "vipBonus": 0
+  },
+  "math": {
+    "WOLFRAM": ""
+  },
+  "menu": {
+    "autoUnsend": {
+      "status": false,
+      "timeOut": 60
+    },
+    "sendAttachments": {
+      "status": false,
+      "random": false,
+      "url": ""
+    }
+  },
+  "minecraft": {
+    "APIKEY": ""
+  },
+  "randomname": {
+    "APIKEY": ""
+  },
+  "subnau": {
+    "APIKEY": ""
+  },
+  "tikinfo": {
+    "apikey": ""
+  },
+  "xidach": {
+    "maxPlayers": 8,
+    "normalWinBonus": 100,
+    "superWinBonus": 200,
+    "epicWinBonus": 500
+  },
+  "log": {
+    "enable": false
+  },
+  "spam": {
+    "spamDelay": 3000
+  },
+  "subnautica": {
+    "APIKEY": ""
+  },
+  "adminOnly": false,
+  "adminPaseOnly": false,
+  "ndhOnly": false
+}
