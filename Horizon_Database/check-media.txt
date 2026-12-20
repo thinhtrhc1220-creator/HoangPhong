@@ -1,0 +1,17 @@
+check-media 2026-12-15T04:05:17.713Z | Node v24.24.0 | win32
+OK   [Hệ thống] Node.js — v24.24.0 | win32 x64 | 10.0.19045
+OK   [Module] sqlite3 (database của bot) — chạy được (16ms)
+OK   [Module] canvas (@napi-rs/canvas — vẽ ảnh ghép, tiktok, ...) — vẽ + xuất PNG được (63ms)
+OK   [Module] jimp (lệnh bolac...) — v2.3.0 (728ms)
+OK   [Module] @distube/ytdl-core (YouTube) — v5.2.3 (API mới v5) (55ms)
+OK   [Mạng] www.youtube.com — HTTP 200 (1079ms)
+OK   [Mạng] soundcloud.com — HTTP 200 (439ms)
+OK   [Mạng] api-v2.soundcloud.com — HTTP 401 (339ms)
+OK   [Mạng] www.tikwm.com — HTTP 403 (300ms)
+OK   [Mạng] graph.facebook.com — HTTP 400 (399ms)
+OK   [YouTube] tìm kiếm "lofi" — 3 kết quả, đầu tiên: "Best of lofi hip hop 2021 ✨ [beats to relax/study " (1524ms)
+OK   [YouTube] tải thử video 19 giây (jNQXAC9IVRw) — ytdl-core: 302KB — "Me at the zoo" (1319ms)
+OK   [YouTube] yt-dlp (tuỳ chọn, dự phòng) — chưa cài (không bắt buộc; cài bằng: winget install yt-dlp)
+OK   [SoundCloud] lấy client_id từ soundcloud.com — lấy được (AIHZ…) (676ms)
+OK   [SoundCloud] tìm kiếm + có luồng MP3 — 3 bài, có MP3 (420ms)
+LOI  [TikTok] tikwm — tìm kiếm — [ERR_BAD_REQUEST] Request failed with status code 403
